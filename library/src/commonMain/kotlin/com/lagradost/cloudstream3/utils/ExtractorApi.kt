@@ -331,6 +331,9 @@ import com.lagradost.cloudstream3.extractors.Yuguaab
 import com.lagradost.cloudstream3.extractors.Zplayer
 import com.lagradost.cloudstream3.extractors.ZplayerV2
 import com.lagradost.cloudstream3.extractors.Ztreamhub
+import com.lagradost.cloudstream3.extractors.AbyssExtractor
+import com.lagradost.cloudstream3.extractors.AbyssCdnExtractor
+import com.lagradost.cloudstream3.extractors.ShortIcuExtractor
 import com.lagradost.cloudstream3.mvvm.logError
 import com.lagradost.cloudstream3.utils.Coroutines.atomicListOf
 import io.ktor.http.Url
@@ -1341,6 +1344,11 @@ val extractorApis: AtomicMutableList<ExtractorApi> = atomicListOf(
     Vids(),
     Playmate(),
     Hexload(),
+// Abyss Player
+    AbyssExtractor(),
+    AbyssCdnExtractor(),
+    ShortIcuExtractor(),
+
 )
 
 
